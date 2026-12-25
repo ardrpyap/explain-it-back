@@ -146,15 +146,15 @@ attached to a chain you already own.
 html · css · javascript · concept-graphs · no-backend · offline-first
 
 ## Try it out
-- Prototype: [LINK — hosted static page, fill after hosting]
-- Code: [LINK — public repository, fill after publishing]
+- Prototype: https://ardrpyap.github.io/explain-it-back/
+- Code: https://github.com/ardrpyap/explain-it-back
 - Demo tip for judges: open the photosynthesis concept, tap "Contoh: penjelasan setengah jadi"
   (half-finished example), send it, watch 3 of 5 links light up and read Sinta's follow-up question;
   then send the complete example and answer her transfer question about the plant in the dark room.
 
 ## Submission checklist (internal, delete before submitting)
-- [ ] Host prototype (GitHub Pages or similar, free) → fill prototype link
-- [ ] Publish repo (index.html, engine.js, README) → fill code link
+- [x] Host prototype (GitHub Pages) → https://ardrpyap.github.io/explain-it-back/ (verified live 200, 25 Dec 2026)
+- [x] Publish repo → https://github.com/ardrpyap/explain-it-back
 - [ ] Upload screenshots: 01-home, 02-session-half, 03-chain-complete, 04-summary (in screenshots/)
 - [ ] Optional 60–90s demo video following the judge tip above
 - [ ] Kawan logs into / creates Devpost account and presses final submit before 29 Dec 2026 12:45 WIB
